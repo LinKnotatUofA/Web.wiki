@@ -13,4 +13,4 @@ Implementing Event Functionality
 Implementing Story Functionality
 
 
-[https://onedrive.live.com/redir?resid=ACC62974386C23F5!35144&authkey=!AA5senQnkKAqCRM&ithint=onenote%2c](Sketches/Plan for the website)
+[Sketches/ Plan for the website](https://onedrive.live.com/redir?resid=ACC62974386C23F5!35144&authkey=!AA5senQnkKAqCRM&ithint=onenote%2c)
