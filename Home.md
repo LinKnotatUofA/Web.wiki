@@ -2,6 +2,9 @@ Welcome to the Web wiki!
 
 Current Team Member: 
 Sam Bao
+Jian Le Tang
+Dennis Troung
+Rupehra Chauhan
 
 Current Status:
 In development.
